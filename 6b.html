@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Output Methods</title>
+  <style>
+    body {
+      font-family: Arial;
+      margin: 20px;
+    }
+    #outputArea {
+      margin-top: 20px;
+      padding: 10px;
+      background-color: #eef;
+      border: 1px solid #99c;
+    }
+    button {
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>JavaScript Output Demonstration</h2>
+
+  <!-- Buttons for each output method -->
+  <button onclick="showAlert()">1. alert()</button>
+  <button onclick="writeToDocument()">2. document.write()</button>
+  <button onclick="logToConsole()">3. console.log()</button>
+  <button onclick="updateInnerHTML()">4. innerHTML</button>
+
+  <!-- Element to show output using innerHTML -->
+  <div id="outputArea">
+    Output area (used by innerHTML method)
+  </div>
+
+  <script>
+    // 1. alert() - Displays output in a popup box
+    function showAlert() {
+      alert("Output using alert(): This is a popup alert box!");
+    }
+
+    // 2. document.write() - Writes directly into the HTML document
+    function writeToDocument() {
+      document.write("Output using document.write(): This replaced the entire page.");
+    }
+
+    // 3. console.log() - Prints message to the browser console
+    function logToConsole() {
+      console.log("Output using console.log(): Check the browser console (F12).");
+      alert("Message logged to the console. Open DevTools to see it.");
+    }
+
+    // 4. innerHTML - Inserts or changes content of an HTML element
+    function updateInnerHTML() {
+      document.getElementById("outputArea").innerHTML = "Output using innerHTML: Content updated in this box.";
+    }
+  </script>
+
+</body>
+</html>

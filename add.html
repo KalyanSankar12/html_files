@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <script>
+            function display() {
+                var a = document.getElementById("abc").value;
+                var b = document.getElementById("def").value;
+
+                var sum = +a + +b;
+
+                document.write("Sum: " + sum);
+            }
+        </script>
+    </head>
+    <body>
+        <input type="text" id="abc" value="Enter first number">
+        <br><br>
+        <input type="text" id="def" value="Enter second number">
+        <br><br>
+        <input type="button" value="Add" onclick="display();">
+    </body>
+</html>

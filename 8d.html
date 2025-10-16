@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <title>
+            FOR - IN,EACH,OF LOOPS;
+        </title>
+    </head>
+    <body>
+        <script>
+            student ={
+                name : "Kalyan Sankar",
+                branch : "CSE",
+                year : 2
+            };
+            for(let key in student){
+                document.write(key + ":" + student[key]+"<br>");
+            }
+            subjects = ["HTML","C++","WEB TECH","PYTHON"];
+            subjects.forEach((element,index) => {
+                document.write(index + ": " + element + "<br>");
+            });
+            for(let subject of subjects){
+                document.write(subject + "<br>");
+            }
+        </script>
+    </body>
+</html>

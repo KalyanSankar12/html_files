@@ -1,0 +1,19 @@
+<html>
+<head>
+    <script>
+        function reverseNumber() {
+            var num = parseInt(prompt("Enter a number:"));
+            var rev = 0,digit;
+            while (num > 0) {
+                digit = num % 10;  
+                rev = rev * 10 + digit;
+                num = parseInt(num / 10); 
+            }
+            document.write("Reversed Number: " + rev);
+        }
+    </script>
+</head>
+<body onload="reverseNumber();">
+
+</body>
+</html>

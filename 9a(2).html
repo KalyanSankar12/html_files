@@ -1,0 +1,20 @@
+
+<html>
+<head>
+<script>
+    function fib() {
+        var n=parseInt(prompt("Enter a number:"));
+        var a=0,b=1,c;
+        document.write("Fibonacci series of "+n+"terms:<br>");
+        for (var i=1;b<n;i++) {
+             c=a+b;
+            document.write(c+" ");
+            a=b;
+            b=c;
+        }
+    }
+</script>
+</head>
+<body onload="fib()">
+</body>
+</html>

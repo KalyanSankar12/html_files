@@ -1,0 +1,30 @@
+<html>
+<head>
+<script>
+    function fact() {
+        var fact=1;
+ var n=parseInt(prompt("Enter a number:"));
+        for (var i=1;i<=n;i++) {
+            fact *= i;
+        }
+       document.write("Factorial of "+n+"is:"+fact);
+    }
+    function fib() {
+        var n=parseInt(prompt("Enter a number:"));
+        var a=0,b=1,c;
+        document.write("Fibonacci series of "+n+":<br>");
+        for (var i=1;b<n;i++) {
+             c=a+b;
+            document.write(c+" ");
+            a=b;
+            b=c;
+        }
+    }
+
+</script>
+</head>
+<body>
+       <input type="button" value="Factorial"onclick="fact();">
+       <input type="button" value="fibbonacci" onclick="fib();">
+</body>
+</html>

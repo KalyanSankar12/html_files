@@ -1,0 +1,36 @@
+<html>
+<body>
+      <script>
+            var a=[10,20,30,40,50];
+      document.write(a + "<br>");
+      a.push(20);
+      document.write(a + "<br>");
+      a.pop();
+      document.write(a + "<br>");
+      a.unshift(5);
+      document.write(a + "<br>");
+      a.shift();
+      document.write(a + "<br>");
+      a.reverse();
+      document.write(a + "<br>");
+      a.sort();
+      document.write(a + "<br>");
+      document.write(a.filter(x => x > 25) + "<br>");
+      a.slice(1,10);
+      document.write(a + "<br>");
+      a.splice(1,2);
+      document.write(a + "<br>");
+      document.write(a.indexOf(15) + "<br>");
+      a.shift();
+      document.write(a + "<br>");
+      document.write(a.includes(40) + "<br>");
+      document.write(a.map(x=>x * 2)+"<br>");
+      var b = [270, 780];
+      var combined = a.concat(b);
+      document.write("After concat([70,80]): " + combined + "<br>");
+      document.write("Every > 5? " + a.every(x => x > 5) + "<br>");
+      document.write("Join with '-': " + a.join("-") + "<br>");
+      
+      </script>
+</body>
+</html>

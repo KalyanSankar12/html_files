@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WEBPAGE REGISTRATION</title>
+    <script>
+        function validateForm() {
+            let name = document.getElementById("name").value.trim();
+            let mobile = document.getElementById("mobile").value.trim();
+            let email = document.getElementById("email").value.trim();
+
+            // Regex patterns
+            let namePattern = /^[A-Za-z][A-Za-z0-9]{5,}$/;  // Starts with letter + alphanumeric, min 6 chars
+            let mobilePattern = /^[0-9]{10}$/;               // Exactly 10 digits
+            let emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+
+            if (!namePattern.test(name)) {
+                alert("Invalid Name! Must start with a letter, contain only alphanumeric characters, and be at least 6 characters long.");
+                return false;
+            }
+
+            if (!mobilePattern.test(mobile)) {
+                alert("Invalid Mobile! Must be exactly 10 digits.");
+                return false;
+            }
+
+            if (!emailPattern.test(email)) {
+                alert("Invalid Email! Format should be like abc@xyz.com");
+                return false;
+            }
+
+            alert("Registration Successful!");
+            return true;
+        }
+    </script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+        form {
+            background-color: #fff;
+            padding: 20px;
+            margin-top: 50px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+            width: 350px;
+        }
+        input[type="text"], input[type="submit"] {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 15px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+        label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h1>REGISTRATION PAGE</h1>
+        <form onsubmit="return validateForm()">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" required><br>
+
+            <label for="mobile">Mobile:</label><br>
+            <input type="text" id="mobile" required><br>
+
+            <label for="email">E-mail:</label><br>
+            <input type="text" id="email" required><br>
+
+            <input type="submit" value="Register">
+        </form>
+    </center>
+</body>
+</html>
